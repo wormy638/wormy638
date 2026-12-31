@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="./assets/banner.png" alt="M. Bozman — Cyber Executive & Command Sergeant Major" width="100%" />
+<img src="./assets/banner.svg" alt="./assets/banner.png" width="100%" />
 
 <br />
 
