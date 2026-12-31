@@ -1,14 +1,14 @@
 <div align="center">
 
 <!-- HERO BANNER -->
-<img src="./assets/banner.png" alt="M. Bozman — Technical Founder — Cyber Executive & Command Sergeant Major" width="100%" />
+<img src="./assets/banner.png" alt="M. Bozman — Cyber Executive & Command Sergeant Major" width="100%" />
 
 <br />
 
 <!-- ANIMATED TERMINAL CLI PROMPT STRIP -->
-<a href="https://github.com/wormy638"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1200&color=00F5D4&center=true&vCenter=true&width=720&height=36&lines=%24+./intro+--exec+%3E+Cyber+Executive+%26+CSM+%C2%B7+20%2B+Yrs+OCO+%26+DCO;%24+whoami+++++++++%3E+Technical+Founder+%7C+Cyber+Executive;%24+cat+ethos.txt++%3E+%22Small%2C+useful+work+over+vague+claims.%22" alt="Animated CLI Prompt Strip" /></a>
+<a href="https://github.com/wormy638"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1200&color=00F5D4&center=true&vCenter=true&width=720&height=36&lines=%24+./intro+--exec+%3E+Cyber+Executive+%26+CSM+%C2%B7+20%2B+Yrs+OCO+%26+DCO;%24+whoami+++++++++%3E+Cyber+Executive;%24+cat+ethos.txt++%3E+%22Small%2C+useful+work+over+vague+claims.%22" alt="Animated CLI Prompt Strip" /></a>
 
-> *Small, useful work over vague claims.*
+> *Zero-dependency, local-first security engineering.*
 
 </div>
 
@@ -62,10 +62,10 @@
 
 <div align="center">
 
-<a href="https://github.com/wormy638"><img src="https://img.shields.io/badge/GitHub-%40wormy638-00897B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub @wormy638" /></a>&nbsp;&nbsp;<a href="https://github.com/wormy638/michaelbozman-cyber"><img src="https://img.shields.io/badge/Technical_Founder-Profile-00F5D4?style=for-the-badge&logo=terminal&logoColor=0D1117" alt="Technical Founder Profile" /></a>
+<a href="https://github.com/wormy638"><img src="https://img.shields.io/badge/GitHub-%40wormy638-00897B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub @wormy638" /></a>&nbsp;&nbsp;<a href="https://github.com/wormy638/michaelbozman-cyber"><img src="https://img.shields.io/badge/Technical_Founder-Profile-00F5D4?style=for-the-badge&logo=terminal&logoColor=0D1117" alt="Cyber Leader Profile" /></a>
 
 <br/><br/>
 
-<sub>M. Bozman · Cyber Executive & Founder</sub>
+<sub>M. Bozman · Cyber Executive & Leader</sub>
 
 </div>
