@@ -6,7 +6,7 @@
 <br />
 
 <!-- ANIMATED TERMINAL CLI PROMPT STRIP -->
-<a href="https://github.com/wormy638"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1200&color=00F5D4&center=true&vCenter=true&width=720&height=36&lines=%24+./intro+--exec+%3E+Cyber+Executive+%26+CSM+%C2%B7+20%2B+Yrs+OCO+%26+DCO;%24+whoami+++++++++%3E+Cyber+Executive;%24+cat+ethos.txt++%3E+%22Zero-Dependency%2C+local-first+.%22" alt="Animated CLI Prompt Strip" /></a>
+<a href="https://github.com/wormy638"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=1200&color=00F5D4&center=true&vCenter=true&width=720&height=36&lines=%24+./intro+--exec+%3E+Cyber+Executive+%26+CSM+%C2%B7+20%2B+Yrs+OCO+%26+DCO;%24+whoami+++++++++%3E+Cyber+Executive%2CCyber+Leader%2CDefender%2CAttacker;%24+cat+ethos.txt++%3E+%22Zero-Dependency%2C+Local-First+.%22" alt="Animated CLI Prompt Strip" /></a>
 
 > *Zero-dependency, local-first security engineering.*
 
