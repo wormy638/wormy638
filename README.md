@@ -16,8 +16,6 @@
 
 ## Products and proof
 
-## Products and proof
-
 <!-- REPOS:START -->
 <!-- REPOS:END -->
 
