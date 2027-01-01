@@ -18,26 +18,41 @@
 
 <table>
   <tr>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/wormy638/SOC-Agent-Skills">SOC AI Skills</a></b><br/><br/>
-      <img src="https://img.shields.io/badge/Cyber_Executive-00897B?style=flat-square" alt="Cyber Executive" />
-      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-      <img src="https://img.shields.io/badge/%E2%98%85-1-00F5D4?style=flat-square" alt="1 Star" /><br/><br/>
-      <sub>Production-ready skill modules for Microsoft Sentinel, Splunk, and Google Chronicle SIEM engineering.</sub>
-    </td>
-    <td width="33%" valign="top">
+    <td width="50%" valign="top">
       <b><a href="https://github.com/wormy638/SABRE">SABRE</a></b><br/><br/>
       <img src="https://img.shields.io/badge/Binary_Rule_Engine-00897B?style=flat-square" alt="Binary Rule Engine" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/%E2%98%85-1-00F5D4?style=flat-square" alt="1 Star" /><br/><br/>
       <sub>Self-contained static binary analyzer and RFC / Suricata / Sigma detection generator.</sub>
     </td>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills">IA Agent Skills</a></b><br/><br/>
-      <img src="https://img.shields.io/badge/Open_Source-00897B?style=flat-square" alt="Open Source" />
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/wormy638/Enterprise-NetSec-IA-Agent-Skills">Enterprise-NetSec-IA-Agent-Skills</a></b><br/><br/>
+      <img src="https://img.shields.io/badge/NetSec_%26_IA-00897B?style=flat-square" alt="NetSec and IA" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/%E2%98%85-1-00F5D4?style=flat-square" alt="1 Star" /><br/><br/>
-      <sub>Production AI agent skills for enterprise network engineering.</sub>
+      <sub>Production AI agent skills for enterprise network engineering (BGP, EVPN, NGFW, NetDevOps) and high-assurance Information Assurance (NIST RMF, DISA STIG, CMMC 2.0, FIPS 140-3, CNSA 2.0).</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/wormy638/SOC-Agent-Skills">SOC-Agent-Skills</a></b><br/><br/>
+      <img src="https://img.shields.io/badge/SIEM_%26_Detection-00897B?style=flat-square" alt="SIEM and Detection" />
+      <img src="https://img.shields.io/badge/Agent_Skills-161B22?style=flat-square" alt="Agent Skills" /><br/><br/>
+      <sub>Production-ready skill modules for Microsoft Sentinel, Splunk, and Google Chronicle SIEM engineering — detection-as-code, threat hunting, EDR telemetry, DFIR, CTI, OT/ICS defense, and purple teaming.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/wormy638/GRC-Agent-Skills">GRC-Agent-Skills</a></b><br/><br/>
+      <img src="https://img.shields.io/badge/GRC_%26_Risk-00897B?style=flat-square" alt="GRC and Risk" />
+      <img src="https://img.shields.io/badge/Agent_Skills-161B22?style=flat-square" alt="Agent Skills" /><br/><br/>
+      <sub>Skill modules for enterprise governance, risk, and compliance covering NIST CSF 2.0, FAIR quantitative risk, OSCAL continuous monitoring, SOX ITGC, EU cyber regulations (NIS2, DORA, CRA), and AI governance.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <b><a href="https://github.com/wormy638/Net-Engineer-Agent-Skills">Net-Engineer-Agent-Skills</a></b><br/><br/>
+      <img src="https://img.shields.io/badge/Network_Engineering-00897B?style=flat-square" alt="Network Engineering" />
+      <img src="https://img.shields.io/badge/Agent_Skills-161B22?style=flat-square" alt="Agent Skills" /><br/><br/>
+      <sub>Skill modules for enterprise network engineering: routing protocols (BGP / OSPF / IS-IS), data center fabrics (EVPN / VXLAN), NGFW, SD-WAN / SASE, and multi-vendor operations.</sub>
     </td>
   </tr>
 </table>
