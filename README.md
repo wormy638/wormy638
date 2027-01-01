@@ -62,7 +62,7 @@
 
 <div align="center">
 
-<a href="https://github.com/wormy638"><img src="https://img.shields.io/badge/GitHub-%40wormy638-00897B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub @wormy638" /></a>&nbsp;&nbsp;<a href="https://github.com/wormy638/michaelbozman-cyber"><img src="https://img.shields.io/badge/Technical_Founder-Profile-00F5D4?style=for-the-badge&logo=terminal&logoColor=0D1117" alt="Cyber Leader Profile" /></a>
+<a href="https://github.com/wormy638"><img src="https://img.shields.io/badge/GitHub-%40wormy638-00897B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub @wormy638" /></a>&nbsp;&nbsp;<a href="https://wormy638.github.io/michaelbozman-cyber/"><img src="https://img.shields.io/badge/Technical_Founder-Profile-00F5D4?style=for-the-badge&logo=terminal&logoColor=0D1117" alt="Cyber Leader Profile" /></a>
 
 <br/><br/>
 
